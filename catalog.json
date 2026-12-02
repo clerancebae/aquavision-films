@@ -8,7 +8,8 @@
       "tr": "Caminandes: Lama Dostlar"
     },
     "credit": "© Blender Foundation | caminandes.com · dichoptic version by AquaVision",
-    "license": "CC BY · creativecommons.org/licenses/by/4.0"
+    "license": "CC BY · creativecommons.org/licenses/by/4.0",
+    "poster": "https://clerancebae.github.io/aquavision-films/films/caminandes3.jpg"
   },
   {
     "id": "spring",
@@ -19,6 +20,7 @@
       "tr": "Bahar"
     },
     "credit": "© Blender Foundation | studio.blender.org · dichoptic version by AquaVision",
-    "license": "CC BY 4.0 · creativecommons.org/licenses/by/4.0"
+    "license": "CC BY 4.0 · creativecommons.org/licenses/by/4.0",
+    "poster": "https://clerancebae.github.io/aquavision-films/films/spring.jpg"
   }
 ]
